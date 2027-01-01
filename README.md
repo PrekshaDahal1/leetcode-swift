@@ -23,6 +23,7 @@ Each file starts with a comment containing the problem link, approach, and time 
 | 2026-12-25 | Group Anagrams | Hash Map / Strings | Medium |
 | 2026-12-26 | Add Two Numbers | Linked List | Medium |
 | 2026-12-29 | Merge Sorted Array | Arrays / Two Pointers | Easy |
+| 2027-01-01 | Palindrome Number | Math | Easy |
 
 ## What I learned
 
@@ -58,6 +59,13 @@ This section tracks the DSA concepts, problem-solving patterns, and techniques I
 - **Merging from the end:** Starting from the largest elements and filling `nums1` backwards prevents overwriting its original values.
 - **In-place modification:** Using the available space in an existing array allows merging with constant auxiliary space.
 - **Time complexity:** Taking advantage of the existing sorted order avoids sorting the entire merged array again, achieving O(m + n) time complexity.
+
+### 2027-01-01
+
+- **Digit manipulation:** `% 10` gets the last digit of a number and `/ 10` removes it.
+- **Reversing a number:** Multiplying the result by 10 and adding each digit builds the number in reverse without converting it to a string.
+- **Edge cases:** Negative numbers are not palindromes because of the minus sign.
+- **Complexity:** The loop runs once per digit, giving O(log10 x) time and O(1) space.
 
 ## Next up
 
